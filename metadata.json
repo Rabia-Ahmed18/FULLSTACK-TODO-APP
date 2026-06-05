@@ -1,0 +1,8 @@
+{
+  "name": "Full-Stack Real-Time Todo List",
+  "description": "A robust, scalable real-time full-stack Todo application with Node.js Express, WebSockets, drag-and-drop reordering, JWT authentication, and categories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
